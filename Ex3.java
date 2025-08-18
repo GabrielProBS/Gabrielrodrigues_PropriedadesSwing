@@ -14,7 +14,6 @@ public class Ex3 {
         textArea.setBackground(Color.LIGHT_GRAY);
         textArea.setFont(new Font("Arial", Font.PLAIN, 12));
         scrollPane.setViewportView(textArea);
-        scrollPane.add(textArea);
 
         frame.add(scrollPane);
         frame.setVisible(true);
